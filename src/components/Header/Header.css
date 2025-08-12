@@ -1,0 +1,131 @@
+/* Container */
+.hd-container {
+  width: 100%;
+  margin: 0;
+  padding: 0 30px;
+}
+
+/* Top bar */
+.hd-topbar {
+  background: #f5f5f5;
+  color: #222;
+  font-size: 14px;
+}
+.hd-topbar__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 36px;
+}
+.hd-topbar__left {
+  display: flex;
+  gap: 20px;
+}
+.hd-topbar__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.hd-select {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 4px 10px;
+  background: #fff;
+}
+
+/* Main bar */
+.hd-mainbar {
+  background: #fff;
+  color: #111;
+}
+.hd-mainbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 76px;
+}
+.hd-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: inherit;
+}
+.hd-logo img {
+  display: block;
+  height: 48px;
+  width: auto;
+  object-fit: contain;
+}
+/* legacy text logo styles kept for optional text-based logo */
+.hd-logo__mark { font-weight: 700; font-size: 28px; color: #b68930; }
+.hd-logo__text { font-size: 22px; letter-spacing: 0.02em; }
+
+.hd-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+.hd-iconbtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 999px;
+  border: 1px solid #e6e6e6;
+  background: #fff;
+  color: #111;
+}
+.hd-iconbtn:hover { border-color: #c9c9c9; }
+
+.hd-cart { position: relative; }
+.hd-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  font-size: 11px;
+  background: #5b7a36; /* green */
+  color: #fff;
+}
+
+/* Nav bar */
+.hd-navbar {
+  background: #fff;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+}
+.hd-nav {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 12px 0;
+  overflow-x: auto;
+}
+.hd-nav__item { white-space: nowrap; }
+.hd-nav__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #111;
+  text-decoration: none;
+  font-size: 15px;
+}
+.hd-nav__link:hover { text-decoration: underline; }
+.hd-nav__chev { opacity: 0.6; }
+
+/* Header wrapper to keep sticky space if desired later */
+.hd-header { box-shadow: 0 0 0 rgba(0,0,0,0); }
+
+@media (max-width: 640px) {
+  .hd-logo__text { display: none; }
+}
+
+

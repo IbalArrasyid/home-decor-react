@@ -1,0 +1,16 @@
+.hd-wa {
+  position: fixed;
+  right: 20px;
+  bottom: 84px; /* above back-to-top */
+  width: 52px;
+  height: 52px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: #25d366;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.18);
+  z-index: 60;
+}
+.hd-wa:hover { filter: brightness(0.95); }
+
