@@ -5,6 +5,7 @@ import WhatsAppFloating from './components/WhatsAppFloating/WhatsAppFloating'
 import Hero from './components/Hero/Hero'
 import ShopByCategory from './components/Category/ShopByCategory'
 import ShopByRoom from './components/Room/ShopByRoom'
+import ShopByFabrics from './components/Fabrics/ShopByFabrics'
 
 function App() {
   return (
@@ -21,12 +22,17 @@ function App() {
       </main>
       <ShopByCategory />
       <main style={{ backgroundColor: '#efefef' }}>
-        <div style={{ width: '100%',fontFamily: 'Futura', fontSize: '40px', 
-          fontWeight: '400', color: '#202020', alignItems: 'center', justifyContent: 'center', display: 'flex', marginTop: '20px' }}>
-          <h2>Shop By Room</h2>
+        <div style={{justifyContent: 'center', display: 'flex', marginTop: '20px' }}>
+          <h2 style={{textAlign: 'center', fontFamily: 'Futura', fontSize: '40px', fontWeight: '400px', color: "#202020"}}>Shop By Room</h2>
         </div>
       </main>
       <ShopByRoom />
+      <main style={{width: "full width"}}>
+        <div>
+          <h2 style={{textAlign: 'center', fontFamily: 'Futura', fontSize: '40px', fontWeight: '400px', color: "#202020"}}>Shop By Fabrics</h2>
+        </div>
+      </main>
+      <ShopByFabrics />
       <Footer />
       <BackToTop />
       <WhatsAppFloating />

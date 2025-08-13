@@ -1,0 +1,10 @@
+:root {
+  --text: #111;
+  --bg: #fff;
+}
+
+html, body { margin: 0; padding: 0; color: var(--text); background: var(--bg); }
+
+* { box-sizing: border-box; }
+
+
